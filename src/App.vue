@@ -24,7 +24,7 @@ watch(cart, value => localStorage.setItem(KEY, JSON.stringify(value)), { deep: t
 
 onMounted(async () => {
   try {
-    const res = await fetch('products.json')
+    const res = await fetch(import.meta.env.VITE_API_URL || '/api/products.php')
     if (!res.ok) throw new Error()
     products.value = await res.json()
   } catch {
