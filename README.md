@@ -14,3 +14,9 @@
 
 ## URL
 https://repair-shop-vmfw.netlify.app/
+
+## Запуск з бекендом
+нужен PHP 8 с pdo_sqlite
+1. php -S localhost:8000 -t backend
+2. npm install
+3. npm run dev
