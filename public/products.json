@@ -1,0 +1,10 @@
+[
+{"id":1,"name":"Чистка ноутбука від пилу","price":500,"category":"Ноутбуки","image":"img/1.svg"},
+{"id":2,"name":"Заміна матриці ноутбука","price":900,"category":"Ноутбуки","image":"img/2.svg"},
+{"id":3,"name":"Заміна клавіатури","price":450,"category":"Ноутбуки","image":"img/3.svg"},
+{"id":4,"name":"Встановлення Windows","price":600,"category":"Комп’ютери","image":"img/4.svg"},
+{"id":5,"name":"Заміна блока живлення ПК","price":350,"category":"Комп’ютери","image":"img/5.svg"},
+{"id":6,"name":"Встановлення SSD","price":400,"category":"Комп’ютери","image":"img/6.svg"},
+{"id":7,"name":"Ремонт підсвітки телевізора","price":1500,"category":"Телевізори","image":"img/7.svg"},
+{"id":8,"name":"Ремонт плати живлення ТВ","price":1100,"category":"Телевізори","image":"img/8.svg"}
+]
